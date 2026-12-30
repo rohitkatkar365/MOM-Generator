@@ -1,0 +1,20 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-groq
+langchain-openai
+langchain-chroma
+sentence-transformers
+faiss-cpu
+groq
+requests
+pydantic
+python-dotenv
+python-docx
+reportlab
+pillow
+imageio-ffmpeg
+pytest

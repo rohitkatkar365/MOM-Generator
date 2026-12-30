@@ -1,0 +1,32 @@
+[server]
+maxUploadSize = 500        # MB; keep equal to MAX_UPLOAD_MB
+enableXsrfProtection = true
+enableStaticServing = true  # serves ./static (the self-hosted font only)
+enableCORS = true          # same-origin only
+fileWatcherType = "poll"   # avoids inotify overflow from watching .venv inside the project
+folderWatchBlacklist = [".venv", "data"]
+
+[client]
+showErrorDetails = false   # never show stack traces in the browser
+toolbarMode = "viewer"      # keeps the Settings menu (theme switch), hides developer options
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+# Shared by both themes. Without `base`, the app follows the device's light/dark setting and
+# the viewer can switch in the menu (top right) > Settings.
+font = "'Atkinson Hyperlegible Next', system-ui, sans-serif"   # @font-face is declared in src/ui.py
+baseFontSize = 17
+
+[theme.light]
+primaryColor = "#4F46E5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F4F8"
+textColor = "#0F172A"
+
+[theme.dark]
+primaryColor = "#818CF8"
+backgroundColor = "#0E1424"
+secondaryBackgroundColor = "#1A2236"
+textColor = "#E6EAF2"

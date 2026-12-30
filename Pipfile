@@ -1,0 +1,35 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[[source]]
+url = "https://download.pytorch.org/whl/cpu"
+verify_ssl = true
+name = "downloadpytorch"
+
+[packages]
+streamlit = "*"
+langchain-core = "*"
+langchain-community = "*"
+langchain-text-splitters = "*"
+langchain-huggingface = "*"
+langchain-groq = "*"
+langchain-openai = "*"
+langchain-chroma = "*"
+sentence-transformers = "*"
+faiss-cpu = "*"
+groq = "*"
+requests = "*"
+pydantic = "*"
+python-dotenv = "*"
+python-docx = "*"
+reportlab = "*"
+pillow = "*"
+imageio-ffmpeg = "*"
+pytest = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"
