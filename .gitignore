@@ -8,3 +8,5 @@ __pycache__/
 1,tx
 .playwright-mcp/
 image.png
+.vercel
+.env*
